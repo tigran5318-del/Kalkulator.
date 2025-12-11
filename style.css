@@ -1,0 +1,15 @@
+td {
+    cursor: pointer;
+    font-size: 22px;
+    text-align: center;
+    padding: 18px !important;
+}
+
+td:hover {
+    background-color: #444 !important;
+}
+
+input {
+    height: 60px;
+    font-size: 28px;
+}
